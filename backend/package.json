@@ -1,4 +1,3 @@
-
 {
   "name": "plannix-backend",
   "version": "1.0.0",
@@ -9,19 +8,21 @@
     "build": "tsc"
   },
   "dependencies": {
-    "express": "*",
-    "mongoose": "*",
     "bcryptjs": "*",
-    "jsonwebtoken": "*",
+    "cors": "*",
     "dotenv": "*",
-    "cors": "*"
+    "express": "*",
+    "jsonwebtoken": "*",
+    "mongoose": "*",
+    "pg": "^8.23.1"
   },
   "devDependencies": {
-    "typescript": "*",
-    "tsx": "*",
-    "@types/node": "*",
+    "@types/cors": "*",
     "@types/express": "*",
     "@types/jsonwebtoken": "*",
-    "@types/cors": "*"
+    "@types/node": "*",
+    "@types/pg": "^8.23.1",
+    "tsx": "*",
+    "typescript": "*"
   }
 }
